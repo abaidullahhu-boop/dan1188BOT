@@ -1,0 +1,13 @@
+credentials/
+openclaw.json
+openclaw.json.bak*
+update-check.json
+identity/device-auth.json
+agents/main/agent/auth-profiles.json
+agents/main/agent/models.json
+agents/main/sessions/
+subagents/
+logs/
+delivery-queue/
+cron/
+workspace/

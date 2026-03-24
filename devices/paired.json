@@ -1,0 +1,31 @@
+{
+  "7c08e64759a5afb99de36a814d184d3ccf88970266a1c9212eaacdb0fc8e02b9": {
+    "deviceId": "7c08e64759a5afb99de36a814d184d3ccf88970266a1c9212eaacdb0fc8e02b9",
+    "publicKey": "yLGe3vA0_iLtQ7aqQaH7JjO1eKVGFqDNNA3RYpN_4zk",
+    "platform": "linux",
+    "clientId": "openclaw-probe",
+    "clientMode": "probe",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.read"
+    ],
+    "approvedScopes": [
+      "operator.read"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "jmsDsg2WaK_jY_4_OicGOS_IsjsQQ1GeEVn0njdnbog",
+        "role": "operator",
+        "scopes": [
+          "operator.read"
+        ],
+        "createdAtMs": 1773830306095
+      }
+    },
+    "createdAtMs": 1773830306094,
+    "approvedAtMs": 1773830306094
+  }
+}
